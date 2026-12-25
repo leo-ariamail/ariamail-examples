@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.leo-ariamail/ariamail",
+  "title": "Ariamail",
+  "description": "Receive-only email inboxes for AI agents: OTP extraction, webhooks, MCP. No send path.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ariamail.dev",
+  "repository": {
+    "url": "https://github.com/leo-ariamail/ariamail-examples",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ariamail.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Ariamail API key> — free key at ariamail.dev",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
